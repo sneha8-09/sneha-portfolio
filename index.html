@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sneha Kothari — MSc Data Science student, programmer and aspiring data science professional.">
+<title>Sneha Kothari | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#20251f; --muted:#626b60; --paper:#f7f4ec; --white:#fffdf8;
+  --green:#294b3b; --green2:#3d6b52; --sage:#dce6d7;
+  --coral:#d9785c; --yellow:#e8bd68; --line:#d9ded2;
+  --shadow:0 18px 50px rgba(32,55,40,.11);
+  --serif:'Playfair Display',Georgia,serif;
+  --sans:'DM Sans',Arial,sans-serif; --mono:'DM Mono',monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.7}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{width:min(1140px,calc(100% - 48px));margin:auto}
+header{position:fixed;z-index:1000;top:0;left:0;width:100%;background:rgba(247,244,236,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(41,75,59,.13)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font:700 24px var(--serif);color:var(--green);letter-spacing:-1px}
+.brand span{color:var(--coral)}
+.navlinks{display:flex;align-items:center;gap:27px}
+.navlinks a{font-size:14px;font-weight:700;color:#39463b;transition:color .2s}
+.navlinks a:hover{color:var(--coral)}
+.nav-social{display:flex;gap:10px;align-items:center}
+.social-icon{width:37px;height:37px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;background:var(--white);transition:transform .2s,background .2s}
+.social-icon:hover{transform:translateY(-3px);background:var(--sage)}
+.social-icon svg{width:17px;height:17px;fill:var(--green)}
+.menu-btn{display:none;border:0;background:var(--green);color:white;border-radius:8px;padding:9px 12px}
+main{padding-top:76px}
+.hero{min-height:650px;display:grid;align-items:center;position:relative;overflow:hidden;background:var(--green);color:#fffdf8}
+.hero:before{content:"";position:absolute;width:480px;height:480px;border:1px solid rgba(255,255,255,.15);border-radius:50%;right:-110px;top:60px;box-shadow:0 0 0 45px rgba(255,255,255,.035),0 0 0 90px rgba(255,255,255,.025)}
+.hero:after{content:"";position:absolute;width:210px;height:210px;background:var(--coral);border-radius:50%;right:14%;bottom:-115px;opacity:.9}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr;gap:55px;align-items:center;padding:90px 0}
+.eyebrow{font:500 12px var(--mono);letter-spacing:2px;text-transform:uppercase;color:var(--yellow)}
+.hero h1{font:600 clamp(54px,7.3vw,91px)/1.04 var(--serif);letter-spacing:-2.8px;margin:18px 0 20px}
+.hero h1 em{font-style:normal;color:#e7bd76}
+.hero p{max-width:590px;color:#e1e9df;font-size:19px;margin:0 0 30px}
+.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:7px;font-weight:700;font-size:14px;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn-light{background:var(--yellow);color:#26372b}
+.btn-outline{border:1px solid rgba(255,255,255,.55);color:white}
+.hero-art{min-height:350px;position:relative;display:grid;place-items:center}
+.art-card{width:min(310px,90%);aspect-ratio:4/5;background:var(--sage);border-radius:160px 160px 22px 22px;display:flex;align-items:center;justify-content:center;position:relative;transform:rotate(3deg);box-shadow:var(--shadow);animation:float 6s ease-in-out infinite}
+.art-card:before{content:"";position:absolute;inset:17px;border:1px solid rgba(41,75,59,.25);border-radius:150px 150px 14px 14px}
+.monogram{font:700 100px var(--serif);color:var(--green);letter-spacing:-10px}
+.art-note{position:absolute;bottom:22px;left:-8px;background:var(--coral);color:white;padding:12px 17px;border-radius:7px;font:500 12px var(--mono);transform:rotate(-5deg)}
+.art-dot{position:absolute;right:2%;top:12%;width:68px;height:68px;background:var(--yellow);border-radius:50%}
+section{padding:100px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:43px}
+.kicker{font:500 12px var(--mono);letter-spacing:2px;color:var(--coral);text-transform:uppercase}
+h2{font:600 clamp(37px,5vw,54px)/1.12 var(--serif);letter-spacing:-1px;margin:8px 0 0;color:var(--green)}
+.section-intro{max-width:440px;color:var(--muted);margin:0;font-size:16px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:start}
+.about-copy{font-size:18px;color:#495449}
+.about-copy p{margin-top:0}
+.about-panel{background:var(--sage);padding:32px;border-radius:12px;position:relative;overflow:hidden}
+.about-panel:after{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(41,75,59,.2);border-radius:50%;right:-50px;bottom:-60px}
+.about-panel h3{font:600 26px var(--serif);margin:0 0 15px;color:var(--green)}
+.about-panel p{margin:0;color:#465548}
+.edu-card{background:var(--white);border:1px solid var(--line);padding:28px;border-radius:12px;display:flex;justify-content:space-between;gap:25px;align-items:start;box-shadow:0 8px 30px rgba(30,50,35,.04)}
+.edu-card h3{font:600 24px var(--serif);margin:0 0 5px;color:var(--green)}
+.edu-card p{margin:0;color:var(--muted)}
+.edu-year{font:500 12px var(--mono);color:var(--coral);white-space:nowrap}
+.skills{background:var(--sage)}
+.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.skill{background:var(--white);padding:19px 18px;border-radius:8px;border:1px solid rgba(41,75,59,.1);font-weight:700;color:var(--green);transition:transform .2s}
+.skill:hover{transform:translateY(-4px)}
+.skill small{display:block;font:11px var(--mono);color:var(--muted);margin-top:4px}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.project{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.project:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+.project-top{height:125px;display:grid;place-items:center;position:relative;overflow:hidden}
+.project:nth-child(1) .project-top{background:#e9d9c9}
+.project:nth-child(2) .project-top{background:#dce6d7}
+.project:nth-child(3) .project-top{background:#f2dfd6}
+.project-symbol{width:64px;height:64px;border-radius:18px;background:var(--green);color:white;display:grid;place-items:center;font:600 25px var(--serif);transform:rotate(-5deg)}
+.project:nth-child(2) .project-symbol{background:var(--coral)}
+.project:nth-child(3) .project-symbol{background:#c49a4e}
+.project-body{padding:24px}
+.project-type{font:500 11px var(--mono);letter-spacing:1.4px;color:var(--coral);text-transform:uppercase}
+.project h3{font:600 23px/1.2 var(--serif);color:var(--green);margin:8px 0 10px}
+.project p{color:var(--muted);font-size:15px;margin:0 0 17px}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tags span{font:11px var(--mono);background:var(--sage);color:var(--green);padding:5px 8px;border-radius:4px}
+.cert-area{background:var(--sage);border-radius:12px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.cert-area h3{font:600 25px var(--serif);margin:0;color:var(--green)}
+.cert-area p{margin:5px 0 0;color:var(--muted)}
+.contact{background:var(--green);color:white}
+.contact h2{color:white}
+.contact .kicker{color:var(--yellow)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.contact-copy{color:#dce7dc;font-size:18px;max-width:480px}
+.contact-links{display:grid;gap:12px}
+.contact-link{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);padding:15px 17px;border-radius:8px;transition:background .2s,transform .2s}
+.contact-link:hover{background:rgba(255,255,255,.15);transform:translateX(4px)}
+.contact-link svg{width:22px;height:22px;fill:#f0c777;flex:none}
+.contact-link span{font-weight:700}
+.contact-link small{display:block;font-size:12px;color:#cbd9cc;font-weight:400}
+footer{background:#203a2e;color:#b9c9ba;padding:22px 0;font-size:13px}
+.footer-row{display:flex;justify-content:space-between;gap:20px}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@keyframes float{0%,100%{transform:translateY(0) rotate(3deg)}50%{transform:translateY(-12px) rotate(1deg)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media(max-width:850px){
+ .navlinks{gap:15px}.navlinks a{font-size:13px}.nav-social{display:none}
+ .hero-grid{grid-template-columns:1fr .65fr;gap:20px}.hero-art{min-height:290px}
+ .project-grid{grid-template-columns:repeat(2,1fr)}.skill-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:650px){
+ body{font-size:16px}.wrap{width:min(100% - 34px,520px)}html{scroll-padding-top:75px}
+ .nav{height:68px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;width:100%;padding:14px 22px 20px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:10px}
+ .navlinks.open{display:flex}.navlinks a{font-size:15px;padding:5px 0}main{padding-top:68px}
+ .hero{min-height:unset}.hero-grid{grid-template-columns:1fr;padding:72px 0 55px}.hero h1{font-size:58px}.hero p{font-size:17px}
+ .hero-art{min-height:250px}.art-card{width:205px;aspect-ratio:1/1;border-radius:50%}.art-card:before{border-radius:50%}.monogram{font-size:78px}
+ section{padding:72px 0}.section-head{display:block}.section-intro{margin-top:14px}
+ .about-grid,.contact-grid{grid-template-columns:1fr;gap:25px}.skill-grid{grid-template-columns:repeat(2,1fr)}
+ .project-grid{grid-template-columns:1fr}.project-top{height:105px}.edu-card,.cert-area{display:block}.edu-year{display:block;margin-top:12px}
+ .cert-area .btn{margin-top:18px}.footer-row{display:block}.footer-row span{display:block;margin-top:5px}
+}
+
+.certificate-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.certificate-card{display:flex;align-items:flex-start;gap:19px;padding:23px;background:var(--white);border:1px solid var(--line);border-radius:11px;transition:transform .22s,box-shadow .22s;min-width:0}
+.certificate-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.certificate-mark{width:64px;height:64px;flex:none;border-radius:15px;background:var(--sage);display:grid;place-items:center;color:var(--green);font:600 19px var(--serif)}
+.certificate-info{min-width:0}
+.certificate-info h3{font:600 21px/1.25 var(--serif);color:var(--green);margin:7px 0}
+.certificate-info p{font-size:14px;color:var(--muted);margin:0 0 13px}
+.certificate-link,.certificate-download{display:inline-block;font-size:13px;font-weight:700;color:var(--green);margin:3px 14px 0 0;text-decoration:underline;text-underline-offset:3px}
+.certificate-download{color:var(--coral)}
+@media(max-width:650px){.certificate-grid{grid-template-columns:1fr}.certificate-card{padding:18px;gap:14px}.certificate-mark{width:52px;height:52px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#home" aria-label="Sneha Kothari home">SK<span>.</span></a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu ☰</button>
+  <nav class="navlinks" id="navLinks" aria-label="Main navigation">
+   <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-social">
+   <a class="social-icon" href="https://www.linkedin.com/in/sneha-kothari-37b535293/" target="_blank" rel="noopener" aria-label="LinkedIn">
+    <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.26 2.37 4.26 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.44c.98 0 1.79-.77 1.79-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+   </a>
+   <a class="social-icon" href="https://github.com/sneha8-09" target="_blank" rel="noopener" aria-label="GitHub">
+    <svg viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.31-3.76-1.31-.51-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.71-1.49-2.47-.28-5.07-1.24-5.07-5.5 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.27-2.6 5.21-5.08 5.49.4.35.76 1.02.76 2.06v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9z"/></svg>
+   </a>
+   <a class="social-icon" href="https://leetcode.com/u/DDHNYjSvhI/" target="_blank" rel="noopener" aria-label="LeetCode">
+    <svg viewBox="0 0 24 24"><path d="M16.7 14.2a.9.9 0 0 1 0-1.8h4.1a.9.9 0 0 1 0 1.8h-4.1zM11.9 2.1l1.3 1.3-7.1 7.1a3.5 3.5 0 0 0 0 5l2.5 2.5a3.5 3.5 0 0 0 5 0l2.1-2.1 1.3 1.3-2.1 2.1a5.3 5.3 0 0 1-7.5 0l-2.5-2.5a5.3 5.3 0 0 1 0-7.5l7-7.2zM9.2 11.2h7.4a.9.9 0 0 1 0 1.8H9.2a.9.9 0 0 1 0-1.8zM14.2 1l1.3 1.3-8.2 8.2-1.3-1.3L14.2 1z"/></svg>
+   </a>
+  </div>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="wrap hero-grid">
+  <div class="reveal">
+   <div class="eyebrow">Portfolio · 2026</div>
+   <h1>Hi, I'm<br><em>Sneha Kothari.</em></h1>
+   <p>MSc Data Science student with an IT background, interested in building useful solutions through programming, data analysis and emerging technologies.</p>
+   <div class="hero-actions"><a class="btn btn-light" href="#projects">Explore my work ↗</a><a class="btn btn-outline" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="hero-art reveal" aria-label="SK monogram artwork">
+   <div class="art-dot"></div><div class="art-card"><div class="monogram">SK</div></div>
+   <div class="art-note">CURIOUS BY NATURE · DATA-DRIVEN BY DESIGN</div>
+  </div>
+ </div>
+</section>
+<section id="about">
+ <div class="wrap">
+  <div class="section-head reveal"><div><div class="kicker">01 / A little about me</div><h2>Curiosity meets<br>problem-solving.</h2></div><p class="section-intro">I enjoy learning how technology works and turning concepts into practical projects.</p></div>
+  <div class="about-grid">
+   <div class="about-copy reveal"><p>My journey began with Information Technology, where I built a foundation in programming, databases and web development. I am now exploring the world of data science and strengthening my understanding of statistics, data handling and analytical thinking.</p><p>I like learning by building: experimenting with tools, understanding the logic behind them and improving one project at a time.</p></div>
+   <div class="about-panel reveal"><h3>What I'm exploring</h3><p>Data analysis · Python programming · Machine learning fundamentals · AI applications · Problem solving</p></div>
+  </div>
+ </div>
+</section>
+<section id="education">
+ <div class="wrap">
+  <div class="section-head reveal"><div><div class="kicker">02 / Education</div><h2>Learning is ongoing.</h2></div></div>
+  <div class="edu-card reveal"><div><h3>M.Sc. Data Science</h3><p>Marwadi University · Rajkot, Gujarat</p><p>Currently pursuing</p></div><div class="edu-year">2026 — Present</div></div>
+  <div class="edu-card reveal" style="margin-top:14px"><div><h3>B.Sc. Information Technology</h3><p>Marwadi University · Rajkot, Gujarat</p><p>CGPA: 9.00 / 10</p></div><div class="edu-year">2023 — 2026</div></div>
+ </div>
+</section>
+<section id="skills" class="skills">
+ <div class="wrap">
+  <div class="section-head reveal"><div><div class="kicker">03 / Skills</div><h2>Tools in my toolkit.</h2></div><p class="section-intro">A growing set of technical skills built through coursework and hands-on practice.</p></div>
+  <div class="skill-grid">
+   <div class="skill reveal">Python<small>Programming</small></div><div class="skill reveal">C / C++<small>Programming</small></div><div class="skill reveal">Java<small>Programming</small></div><div class="skill reveal">PHP<small>Web development</small></div>
+   <div class="skill reveal">HTML / CSS<small>Web development</small></div><div class="skill reveal">JavaScript<small>Web development</small></div><div class="skill reveal">SQL / MySQL<small>Databases</small></div><div class="skill reveal">Pandas<small>Data analysis</small></div>
+   <div class="skill reveal">NumPy<small>Data analysis</small></div><div class="skill reveal">Matplotlib<small>Visualization</small></div><div class="skill reveal">Statistics<small>Data science</small></div><div class="skill reveal">OOP & DSA<small>Core concepts</small></div>
+  </div>
+ </div>
+</section>
+<section id="projects">
+ <div class="wrap">
+  <div class="section-head reveal"><div><div class="kicker">04 / Selected work</div><h2>Projects with purpose.</h2></div><p class="section-intro">Academic projects and case studies where I put concepts into practice.</p></div>
+  <div class="project-grid">
+   <article class="project reveal"><div class="project-top"><div class="project-symbol">TB</div></div><div class="project-body"><div class="project-type">Healthcare · Completed</div><h3>TB Detection Using Chest X-rays</h3><p>A healthcare-focused machine learning project exploring tuberculosis detection from chest X-ray images.</p><div class="tags"><span>Python</span><span>Machine Learning</span><span>Medical Imaging</span></div></div></article>
+   <article class="project reveal"><div class="project-top"><div class="project-symbol">CC</div></div><div class="project-body"><div class="project-type">Academic case study</div><h3>Clean City – Waste Collection Tracker</h3><p>A small data-management case study to organize waste collection records, validate entries, store data and visualize collection status.</p><div class="tags"><span>Python</span><span>Pandas</span><span>SQLite</span><span>Matplotlib</span></div></div></article>
+   <article class="project reveal"><div class="project-top"><div class="project-symbol">BC</div></div><div class="project-body"><div class="project-type">Web development</div><h3>BloodCare – Blood Bank & Donation Platform</h3><p>A website concept that helps users find blood by area or city and register as donors for local donation camps.</p><div class="tags"><span>PHP</span><span>MySQL</span><span>HTML</span><span>CSS</span></div></div></article>
+  </div>
+ </div>
+</section>
+<section id="certifications">
+ <div class="wrap">
+  <div class="section-head reveal"><div><div class="kicker">05 / Certifications</div><h2>Learning beyond class.</h2></div><p class="section-intro">Course completion certificates from Infosys Springboard and AWS Training &amp; Certification.</p></div>
+  <div class="certificate-grid">
+
+    <article class="certificate-card reveal">
+      <div class="certificate-mark">AI</div>
+      <div class="certificate-info">
+        <div class="project-type">Infosys Springboard</div>
+        <h3>Introduction to Artificial Intelligence</h3>
+        <p>Completed: 19 July 2025</p>
+        <a class="certificate-link" href="certificates/AI.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+        <a class="certificate-download" href="certificates/AI.pdf" download="AI.pdf">Download PDF ↓</a>
+      </div>
+    </article>
+
+    <article class="certificate-card reveal">
+      <div class="certificate-mark">CY</div>
+      <div class="certificate-info">
+        <div class="project-type">Infosys Springboard</div>
+        <h3>Cyber Security and Applied Ethical Hacking</h3>
+        <p>Completed: 22 December 2025</p>
+        <a class="certificate-link" href="certificates/cyber_security.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+        <a class="certificate-download" href="certificates/cyber_security.pdf" download="cyber_security.pdf">Download PDF ↓</a>
+      </div>
+    </article>
+
+    <article class="certificate-card reveal">
+      <div class="certificate-mark">DB</div>
+      <div class="certificate-info">
+        <div class="project-type">Infosys Springboard</div>
+        <h3>Database Management System Part - 1</h3>
+        <p>Completed: 22 September 2026</p>
+        <a class="certificate-link" href="certificates/DBMS.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+        <a class="certificate-download" href="certificates/DBMS.pdf" download="DBMS.pdf">Download PDF ↓</a>
+      </div>
+    </article>
+
+    <article class="certificate-card reveal">
+      <div class="certificate-mark">NoSQL</div>
+      <div class="certificate-info">
+        <div class="project-type">Infosys Springboard</div>
+        <h3>Introduction to NoSQL databases</h3>
+        <p>Completed: 19 October 2026</p>
+        <a class="certificate-link" href="certificates/NoSql.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+        <a class="certificate-download" href="certificates/NoSql.pdf" download="NoSql.pdf">Download PDF ↓</a>
+      </div>
+    </article>
+
+    <article class="certificate-card reveal">
+      <div class="certificate-mark">PY</div>
+      <div class="certificate-info">
+        <div class="project-type">Infosys Springboard</div>
+        <h3>Introduction to Python</h3>
+        <p>Completed: 20 March 2025</p>
+        <a class="certificate-link" href="certificates/Python.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+        <a class="certificate-download" href="certificates/Python.pdf" download="Python.pdf">Download PDF ↓</a>
+      </div>
+    </article>
+
+    <article class="certificate-card reveal">
+      <div class="certificate-mark">AWS</div>
+      <div class="certificate-info">
+        <div class="project-type">AWS Training &amp; Certification</div>
+        <h3>AWS SimuLearn: Cloud Computing Essentials</h3>
+        <p>Completed: 23 December 2025</p>
+        <a class="certificate-link" href="certificates/SimulearnCertificate.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+        <a class="certificate-download" href="certificates/SimulearnCertificate.pdf" download="SimulearnCertificate.pdf">Download PDF ↓</a>
+      </div>
+    </article>
+
+    <article class="certificate-card reveal">
+      <div class="certificate-mark">WIN</div>
+      <div class="certificate-info">
+        <div class="project-type">Marwadi University · Faculty of Computer Applications</div>
+        <h3>Logic League 1 – DSA Coding Test</h3>
+        <p><strong>Achievement:</strong> Winner · 21 October 2026</p>
+        <a class="certificate-link" href="certificates/logic_league_certificate.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+        <a class="certificate-download" href="certificates/logic_league_certificate.pdf" download="Logic_League_DSA_Winner_Certificate.pdf">Download PDF ↓</a>
+      </div>
+    </article>
+
+  </div>
+ </div>
+</section>
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="section-head reveal"><div><div class="kicker">06 / Contact</div><h2>Let's connect.</h2></div></div>
+  <div class="contact-grid">
+   <p class="contact-copy reveal">Interested in connecting, sharing ideas or discussing opportunities? Find me on these platforms.</p>
+   <div class="contact-links reveal">
+    <a class="contact-link" href="mailto:snehakothari896@gmail.com"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg><div><span>Email</span><small>Send me a message</small></div></a>
+    <a class="contact-link" href="https://www.linkedin.com/in/sneha-kothari-37b535293/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.26 2.37 4.26 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg><div><span>LinkedIn</span><small>Professional profile</small></div></a>
+    <a class="contact-link" href="https://github.com/sneha8-09" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.56.1.76-.24.76-.54v-2.08c-3.1.67-3.76-1.31-3.76-1.31-.51-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.71-1.49-2.47-.28-5.07-1.24-5.07-5.5 0-1.22.44-2.21 1.15-2.99-.12-.28-.5-1.42.11-2.95 0 0 .94-.3 3.05 1.14a10.6 10.6 0 0 1 5.55 0c2.11-1.44 3.05-1.14 3.05-1.14.61 1.53.23 2.67.11 2.95.72.78 1.15 1.77 1.15 2.99 0 4.27-2.6 5.21-5.08 5.49.4.35.76 1.02.76 2.06v3.06c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9z"/></svg><div><span>GitHub</span><small>Code and projects</small></div></a>
+    <a class="contact-link" href="https://leetcode.com/u/DDHNYjSvhI/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16.7 14.2a.9.9 0 0 1 0-1.8h4.1a.9.9 0 0 1 0 1.8h-4.1zM11.9 2.1l1.3 1.3-7.1 7.1a3.5 3.5 0 0 0 0 5l2.5 2.5a3.5 3.5 0 0 0 5 0l2.1-2.1 1.3 1.3-2.1 2.1a5.3 5.3 0 0 1-7.5 0l-2.5-2.5a5.3 5.3 0 0 1 0-7.5l7-7.2zM9.2 11.2h7.4a.9.9 0 0 1 0 1.8H9.2a.9.9 0 0 1 0-1.8z"/></svg><div><span>LeetCode</span><small>Problem-solving profile</small></div></a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 Sneha Kothari</span><span>Designed with curiosity and a little bit of code.</span></div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn');
+const navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
